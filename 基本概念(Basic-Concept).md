@@ -38,4 +38,4 @@ Elasticsearch是一个近实时搜索平台，这意味着在你将数据写入E
 
 枯燥的讲完了，下面将会是比较有趣的部分...
 
-[<< Elasticsearch入门指北](https://github.com/Ryan1985/ElasticSearchReferences/wiki/ElasticSearch%E5%85%A5%E9%97%A8%E6%8C%87%E5%8C%97)
+[<< Elasticsearch入门指北](https://github.com/Ryan1985/ElasticSearchReferences/wiki/ElasticSearch%E5%85%A5%E9%97%A8%E6%8C%87%E5%8C%97(Getting-Started))
