@@ -8,4 +8,6 @@ Elasticsearch可以被用在以下场景:
 
 后面的文章将会帮助你逐步了解如何设置、运行Elasticsearch，并逐渐分析Elasticsearch的内部运行，教您运行基本的操作（比如索引操作，查询，修改数据等）。在读完本教程以后，你将会对Elasticsearch是什么，以及它是怎么运行的有一个非常好的了解，同时也非常希望您可以从中受到启发而构建出复杂的查询应用并且从您自己的数据中挖掘出更多信息
 
+
+***
 [基本概念 >>](https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
