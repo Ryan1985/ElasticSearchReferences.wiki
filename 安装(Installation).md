@@ -1,7 +1,7 @@
 > 如果你使用[Elastic Cloud](https://www.elastic.co/cloud)中的Elasticsearch Service，你可以跳过整个安装过程。
 
 Elasticsearch的运行需要Java8以上版本。目前至写这个文档时，推荐使用Oracle JDK版本1.8.0_131。由于JAVA的安装方法因不同的平台而不同，因此此处我们不再赘述。Oracle的官方推荐安装文档可以在[Oracle官方网站](http://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)中查看。另外，在安装Elasticsearch以前，请务必检查环境中的Java版本，方法为:
-> java -version 
+> java -version \r\n
 echo $JAVA_HOME
 
 当Java环境都已设置完毕以后，我们便可以下载并且运行Elasicsearch。最新的安装包可以在[这里](https://www.elastic.co/downloads/elasticsearch)找到，历史的安装包可以在[这里](https://www.elastic.co/downloads/past-releases)找到。每一个安装包你都可以选择zip,tar,deb或者RPM方式，如果是windows环境，可以下载msi安装包.
