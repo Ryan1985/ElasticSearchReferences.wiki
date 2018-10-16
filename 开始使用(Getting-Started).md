@@ -10,4 +10,4 @@ Elasticsearch可以被用在以下场景:
 
 
 
-                                                                         [基本概念 >>](https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
+     [基本概念 >>](https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
