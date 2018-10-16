@@ -8,3 +8,5 @@ Elasticsearch可以被用在以下场景:
 * 比如当有一些分析或者商务智能(BI)需求需要能够快速查询、分析、图形化大量数据（百万千万级）时，你可以使用Elasticsearch来存储数据，然后使用Kibana（ELK中的K）将你需要的重要数据组合成一个自定义的可视化仪表盘。另外，你还可以使用Elasticsearch的聚合功能来为你提供复杂的商务智能查询。
 
 后面的文章将会帮助你逐步了解如何设置、运行Elasticsearch，并逐渐分析Elasticsearch的内部运行，教您运行基本的操作（比如索引操作，查询，修改数据等）。在读完本教程以后，你将会对Elasticsearch是什么，以及它是怎么运行的有一个非常好的了解，同时也非常希望您可以从中受到启发而构建出复杂的查询应用并且从您自己的数据中挖掘出更多信息
+
+                                                                                                              [基本概念 >>](https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
