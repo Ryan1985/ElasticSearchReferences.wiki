@@ -74,6 +74,9 @@ tar文件可以使用以下指令下载(Elasticsearch6.4.2为例)：
 
 
 
+[<< 基本概念](https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept))
+
+
 
 
 
