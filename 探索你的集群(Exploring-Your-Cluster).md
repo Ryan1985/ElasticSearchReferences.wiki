@@ -5,3 +5,8 @@
 * 对你的索引进行增删改查(CRUD)操作
 * 对你的数据进行分页，排序，过滤，聚合，脚本控制等等
 
+
+<div align="right">
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept)"><< 基本概念</a>|
+<a href="">集群的状态 >></a>
+</div>
