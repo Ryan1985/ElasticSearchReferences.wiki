@@ -76,7 +76,7 @@ tar文件可以使用以下指令下载(Elasticsearch6.4.2为例)：
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept)"><< 基本概念</a>|
-<a href="">探索你的集群 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%8E%A2%E7%B4%A2%E4%BD%A0%E7%9A%84%E9%9B%86%E7%BE%A4(Exploring-Your-Cluster)">探索你的集群 >></a>
 </div>
 
 
