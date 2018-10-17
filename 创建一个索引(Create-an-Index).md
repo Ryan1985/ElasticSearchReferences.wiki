@@ -13,6 +13,6 @@ GET /_cat/indices?v
 也许你也注意到了customer索引的状态为警告(yellow)，根据我们先前的讲解，这个警告意味着有一些副本目前工作不正常。原因为Elasticsearch默认创建一个副本，由于我们当前集群中只有一个节点，为了高可用性(一个副本和主分片不能在同一个节点)，当前的副本是无法正常工作的，只有当集群中有另外至少一个节点加入以后才会恢复正常。只要有新的节点加入集群，这个索引的状态会自动变为正常(green)。
 
 <div align="right">
-<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept)"><< 列出索引</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%97%E5%87%BA%E7%B4%A2%E5%BC%95(List-All-Indices)"><< 列出索引</a>|
 <a href="">创建并查询一个文档 >></a>
 </div>
