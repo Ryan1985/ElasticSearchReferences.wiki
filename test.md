@@ -16,9 +16,24 @@ I think you should use an
   <dd>Is something people use sometimes.</dd>
 
   <dt>Markdown in HTML</dt>
+  <dd align="left">112233</dd>
   <dd align="right">Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
 </dl>
 
+<div>
+<div style="float:left">左边的第一个层</div>
+<div style="float:right">并排的层</div>
+</div>
 
-<div  align="right">tttt</div>
 
+
+<div style="display:inline">左边的第一个层</div>
+<div style="display:inline">并排的层</div>
+
+
+<div style="display:inline-block">
+<div align="left">tttt</div>
+<div align="right">
+<a href="http://www.baidu.com">aaa</a>
+</div>
+</div>
