@@ -39,7 +39,7 @@
 我们仅得到了一个简单的返回，里面有这个文档的索引（_index），类型(_type)，id(_id),版本(_version)，是否获取到(found)，数据(_source),而数据(_source)的内容就是我们前面保存的数据的JSON格式对象。  
 
 <div align="right">
-<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept)"><< 创建一个索引</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%B4%A2%E5%BC%95(Create-an-Index)"><< 创建一个索引</a>|
 <a href="">删除一个索引 >></a>
 </div>
 
