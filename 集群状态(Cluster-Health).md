@@ -2,10 +2,14 @@
 我们使用_cat指令来检查集群状态，如果你前面安装了插件Kibana,在Kibana控制台中，点击Dev Tools，将以下脚本填写入数据框中
 > GET /_cat/health?v
 
-如果使用curl，可以使用一下脚本复制到终端中
+如果使用curl，可以使用一下脚本复制到终端中  
 > curl -X GET "localhost:9200/_cat/health?v"
 
 于是，你可以看到回复：
+| epoch | timestamp | cluster | status | node.total | node.data | shards | pri | relo | init | unassign | pending_tasks | max_task_wait_time | active_shards_percent | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| 1475247709 | 17:01:49 | elasticsearch | green | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | - | 100.00% | 
+
 <table>
 <tr>
 <td>epoch</td>
@@ -47,8 +51,8 @@
 * 异常(red) - 有一些数据不可用(整个集群的部分功能正常)
 **注意：**当集群的健康状态为异常(red)是，集群依旧可以通过可用的分配对某些查询请求提供正常的服务，但是因为有部分分片缺失，务必尽快修复问题。
 再次看一下前面的回复信息，由于我们的索引中没有数据，目前我们可以看到总计1个节点，0个分片。值得注意的是，因为我们使用了默认的集群名称(elasticsearch)，同时Elasticsearch在同一台机器上查询节点时默认使用的是单播的方式，因此有几率会导致一个集群启动多个电脑上的节点。在这个情况下，你可以看到大于1个的节点数。
-我们也可以使用以下方式列出集群中的节点信息：
-> GET /_cat/nodes?v
+我们也可以使用以下方式列出集群中的节点信息：  
+GET /_cat/nodes?v
 
 返回值为:
 <table>
