@@ -8,5 +8,5 @@
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%AE%89%E8%A3%85(Installation)"><< 安装</a>|
-<a href="">集群的状态 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E9%9B%86%E7%BE%A4%E7%8A%B6%E6%80%81(Cluster-Health)">集群的状态 >></a>
 </div>
