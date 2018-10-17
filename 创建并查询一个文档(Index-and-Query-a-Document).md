@@ -40,6 +40,6 @@
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%B4%A2%E5%BC%95(Create-an-Index)"><< 创建一个索引</a>|
-<a href="">删除一个索引 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%A0%E9%99%A4%E4%B8%80%E4%B8%AA%E7%B4%A2%E5%BC%95(Delete-an-Index)">删除一个索引 >></a>
 </div>
 
