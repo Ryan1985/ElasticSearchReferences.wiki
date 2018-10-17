@@ -22,15 +22,15 @@ tar文件可以使用以下指令下载(Elasticsearch6.4.2为例)：
 对于windows用户，我们推荐使用MSI的方式安装，安装包里包含一个GUI用户界面，界面会引导你完成安装步骤。
 首先，下载Elasticsearch（6.4.2为例）:[点此下载](https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.4.2.msi)
 然后双击下载的文件，启动GUI界面
-![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_locations.png)
+![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_locations.png)  
 然后选择是否需要安装为一个服务,为了与tar安装的例子统一，我们这里不安装为服务:
-![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_no_service.png)
+![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_no_service.png)  
 对于配置界面，我们使用默认配置:
-![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_configuration.png)
+![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_configuration.png)  
 为了与tar安装例子统一，我们这里不使用任何插件:
-![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_plugins.png)
+![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_plugins.png)  
 点击安装以后，Elasticsearch将会被安装到PC上:
-![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_success.png)
+![](https://www.elastic.co/guide/en/elasticsearch/reference/current/images/msi_installer/msi_installer_success.png)  
 默认情况下，Elasticsearch会被安装到%PROGRAMFILES%\Elastic\Elasticsearch目录下。可以通过一下方式进入这个目录下的bin文件夹下：
 **命令行模式:**
 > cd %PROGRAMFILES%\Elastic\Elasticsearch\bin
@@ -74,8 +74,10 @@ tar文件可以使用以下指令下载(Elasticsearch6.4.2为例)：
 
 
 
-[<< 基本概念](https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept))
-
+<div align="right">
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept)"><< 基本概念</a>|
+<a href="">探索你的集群 >></a>
+</div>
 
 
 
