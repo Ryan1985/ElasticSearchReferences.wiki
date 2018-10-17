@@ -6,44 +6,11 @@
 > curl -X GET "localhost:9200/_cat/health?v"
 
 于是，你可以看到回复：
+
 | epoch | timestamp | cluster | status | node.total | node.data | shards | pri | relo | init | unassign | pending_tasks | max_task_wait_time | active_shards_percent | 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | 1475247709 | 17:01:49 | elasticsearch | green | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | - | 100.00% | 
 
-<table>
-<tr>
-<td>epoch</td>
-<td>timestamp</td>
-<td>cluster</td>
-<td>status</td>
-<td>node.total</td>
-<td>node.data</td>
-<td>shards</td>
-<td>pri</td>
-<td>relo</td>
-<td>init</td>
-<td>unassign</td>
-<td>pending_tasks</td>
-<td>max_task_wait_time</td>
-<td>active_shards_percent</td>
-</tr>
-<tr>
-<td>1475247709</td>
-<td>17:01:49</td>
-<td>elasticsearch</td>
-<td>green</td>
-<td>1</td>
-<td>1</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>0</td>
-<td>-</td>
-<td>100.00%</td>
-</tr>
-</table>
 从中你可以看到我们的集群名称"elasticsearch"已经启动并且状态为正常(green)
 集群的健康状态只会是正常(green)、警告(yellow)、异常(red)中的一种。
 * 正常(green) - 一切正常,整个集群的功能都正常。
@@ -55,32 +22,11 @@
 GET /_cat/nodes?v
 
 返回值为:
-<table>
-<tr>
-<td>ip</td>
-<td>heap.percent</td>
-<td>ram.percent</td>
-<td>cpu</td>
-<td>load_1m</td>
-<td>load_5m</td>
-<td>load_15m</td>
-<td>node.role</td>
-<td>master</td>
-<td>name</td>
-</tr>
-<tr>
-<td>127.0.0.1</td>
-<td>10</td>
-<td>5</td>
-<td>5</td>
-<td>4.46</td>
-<td></td>
-<td></td>
-<td>mdi</td>
-<td>*</td>
-<td>PB2SGZY</td>
-</tr>
-</table>
+
+| ip | heap.percent | ram.percent | cpu load_1m | load_5m | load_15m | node.role | master | name | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| 127.0.0.1 | 10 | 5 | 5 | 4.46 |  | mdi | * | PB2SGZY | 
+
 从上面，我们可以看到我们的节点名称为PB2SGZY,这个就是我们当前集群中的节点的名称。
 
 <div align="right">
