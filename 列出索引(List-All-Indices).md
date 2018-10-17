@@ -9,6 +9,6 @@
 意思就是我们的集群中没有任何索引
 
 <div align="right">
-<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept)"><< 集群状态</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E9%9B%86%E7%BE%A4%E7%8A%B6%E6%80%81(Cluster-Health)"><< 集群状态</a>|
 <a href="">创建一个索引 >></a>
 </div>
