@@ -25,9 +25,9 @@
 
 返回值为:
 
-| ip | heap.percent | ram.percent | cpu load_1m | load_5m | load_15m | node.role | master | name | 
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | 
-| 127.0.0.1 | 10 | 5 | 5 | 4.46 |  | mdi | * | PB2SGZY | 
+| ip | heap.percent | ram.percent | cpu | load_1m | load_5m | load_15m | node.role | master | name | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
+| 127.0.0.1 | 10 | 5 | 5 | 4.46 |  |  | mdi | * | PB2SGZY | 
 
 从上面，我们可以看到我们的节点名称为PB2SGZY,这个就是我们当前集群中的节点的名称。
 
