@@ -35,6 +35,6 @@ Elasticsearch为数据的维护以及查询提供了准实时的性能。默认�
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%A0%E9%99%A4%E4%B8%80%E4%B8%AA%E7%B4%A2%E5%BC%95(Delete-an-Index)"><< 删除一个索引</a>|
-<a href="">部分更新文档 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E9%83%A8%E5%88%86%E4%BF%AE%E6%94%B9%E6%96%87%E6%A1%A3(Updating-Documents)">部分更新文档 >></a>
 </div>
 
