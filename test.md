@@ -1,5 +1,12 @@
 123123  
 1234312  
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+
 <a href="http://www.baidu.com" align="right">33333</a>  
 <div style="text-align: right"> your-text-here </div>
 |左对齐|居中对齐|右对齐|
