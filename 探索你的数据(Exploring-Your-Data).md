@@ -32,6 +32,6 @@ curl "localhost:9200/_cat/indices?v"
 
 
 <div align="right">
-<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%A0%E9%99%A4%E6%96%87%E6%A1%A3(Deleting-Documents)"><< 删除文档</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%89%B9%E9%87%8F%E5%A4%84%E7%90%86(Batch-Processing)"><< 批量处理</a>|
 <a href="">查询接口 >></a>
 </div>
