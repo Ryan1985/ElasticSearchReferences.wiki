@@ -25,6 +25,6 @@ DELETE /customer
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%9F%A5%E8%AF%A2%E4%B8%80%E4%B8%AA%E6%96%87%E6%A1%A3(Index-and-Query-a-Document)"><< 创建并查询一个文档</a>|
-<a href="">修改你的文档数据 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%94%B9%E5%8F%98%E4%BD%A0%E7%9A%84%E6%96%87%E6%A1%A3%E6%95%B0%E6%8D%AE(Modifying-Your-Data)">修改你的文档数据 >></a>
 </div>
 
