@@ -22,7 +22,7 @@
 Elasticsearch提供了通过一个查询条件批量更新文档的功能，类似于SQL里的UPDATE...WHERE语句功能
 
 <div align="right">
-<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%94%B9%E5%8F%98%E4%BD%A0%E7%9A%84%E6%96%87%E6%A1%A3%E6%95%B0%E6%8D%AE(Modifying-Your-Data)"><< 修改你的数据</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%94%B9%E5%8F%98%E4%BD%A0%E7%9A%84%E6%96%87%E6%A1%A3%E6%95%B0%E6%8D%AE(Modifying-Your-Data)"><< 改变你的文档数据</a>|
 <a href="">删除文档 >></a>
 </div>
 
