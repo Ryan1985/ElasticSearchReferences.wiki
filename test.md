@@ -16,5 +16,5 @@ I think you should use an
   <dd>Is something people use sometimes.</dd>
 
   <dt>Markdown in HTML</dt>
-  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+  <dd align="right">Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
 </dl>
