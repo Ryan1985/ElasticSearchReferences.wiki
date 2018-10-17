@@ -7,6 +7,6 @@
 
 
 <div align="right">
-<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept)"><< 基本概念</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%AE%89%E8%A3%85(Installation)"><< 安装</a>|
 <a href="">集群的状态 >></a>
 </div>
