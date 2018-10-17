@@ -33,6 +33,6 @@
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%8E%A2%E7%B4%A2%E4%BD%A0%E7%9A%84%E9%9B%86%E7%BE%A4(Exploring-Your-Cluster)"><< 探索你的集群</a>|
-<a href="">列出索引 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%97%E5%87%BA%E7%B4%A2%E5%BC%95(List-All-Indices)">列出索引 >></a>
 </div>
 
