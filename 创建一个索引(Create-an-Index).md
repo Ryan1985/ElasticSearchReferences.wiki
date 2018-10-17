@@ -15,5 +15,5 @@ GET /_cat/indices?v
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%97%E5%87%BA%E7%B4%A2%E5%BC%95(List-All-Indices)"><< 列出索引</a>|
-<a href="">创建并查询一个文档 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%9B%E5%BB%BA%E5%B9%B6%E6%9F%A5%E8%AF%A2%E4%B8%80%E4%B8%AA%E6%96%87%E6%A1%A3(Index-and-Query-a-Document)">创建并查询一个文档 >></a>
 </div>
