@@ -33,5 +33,5 @@ curl "localhost:9200/_cat/indices?v"
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%89%B9%E9%87%8F%E5%A4%84%E7%90%86(Batch-Processing)"><< 批量处理</a>|
-<a href="">查询接口 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(The-Search-API)">查询接口 >></a>
 </div>
