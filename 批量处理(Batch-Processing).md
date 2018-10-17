@@ -19,5 +19,5 @@
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%88%A0%E9%99%A4%E6%96%87%E6%A1%A3(Deleting-Documents)"><< 删除文档</a>|
-<a href="">探索你的数据 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%8E%A2%E7%B4%A2%E4%BD%A0%E7%9A%84%E6%95%B0%E6%8D%AE(Exploring-Your-Data)">探索你的数据 >></a>
 </div>
