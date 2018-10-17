@@ -5,8 +5,9 @@ GET /_cat/indices?v
 第一个命令中，我们使用了PUT谓词创建了一个名称为"customer"的索引，再参数部分添加了pretty,它可以告诉Elasticsearch当返回值为JSON数据时，将数据格式化为更容易阅读的格式。
 返回结果为:
 
-|health | status | index | uuid | pri | rep | docs.count | docs.deleted | store.size | pri.store.size |
-|yellow | open | customer | 95SQ4TSUT7mWBT7VNHH67A | 5 | 1 | 0 | 0 | 260b | 260b |
+| health | status | index | uuid | pri | rep | docs.count | docs.deleted | store.size | pri.store.size |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| yellow | open | customer | 95SQ4TSUT7mWBT7VNHH67A | 5 | 1 | 0 | 0 | 260b | 260b |
 
 第二个命令的返回值告诉了我们现在有1个名称为customer的索引，并且他有5个主分片以及1个副本，索引中没有数据(0 document)  
 
