@@ -30,7 +30,7 @@ GET /_cat/nodes?v
 从上面，我们可以看到我们的节点名称为PB2SGZY,这个就是我们当前集群中的节点的名称。
 
 <div align="right">
-<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5(Basic-Concept)"><< 探索你的集群</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%8E%A2%E7%B4%A2%E4%BD%A0%E7%9A%84%E9%9B%86%E7%BE%A4(Exploring-Your-Cluster)"><< 探索你的集群</a>|
 <a href="">列出索引 >></a>
 </div>
 
