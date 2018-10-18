@@ -64,7 +64,7 @@
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%8E%A2%E7%B4%A2%E4%BD%A0%E7%9A%84%E6%95%B0%E6%8D%AE(Exploring-Your-Data)"><< 探索你的数据</a>|
-<a href="">查询语句简介 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%9F%A5%E8%AF%A2%E8%AF%AD%E5%8F%A5%E7%AE%80%E4%BB%8B(Introducing-the-Query-Language)">查询语句简介 >></a>
 </div>
 
 
