@@ -36,5 +36,5 @@ Elasticsearch使用了特定的JSON格式语言来进行查询，这个语言被
 
 <div align="right">
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(The-Search-API)"><< 查询接口</a>|
-<a href="">执行查询操作 >></a>
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%89%A7%E8%A1%8C%E6%9F%A5%E8%AF%A2%E6%93%8D%E4%BD%9C(Executing-Searches)">执行查询操作 >></a>
 </div>
