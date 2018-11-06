@@ -23,3 +23,9 @@
 仔细看一下上面的例子，`bool`查询包括了一个`match_all`的条件（位于query中）以及一个`range`查询(位于filter中)。我们可以使用其他任何查询条件来替换query和filter部分。在上面的例子中，我们很明确可以看出是查询所有在`range`范围中的文档，文档之间没有优先级。  
 除了`match_all`,`match`,`bool`以及`range`查询，还有许多其他的查询类型，这里我们就不展开了，因为我们已经对查询是如何工作的有了基本的理解，其他的查询方式在我们后面的学习以及试验过程中将不会太困难。  
 
+
+<div align="right">
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%9F%A5%E8%AF%A2%E8%AF%AD%E5%8F%A5%E7%AE%80%E4%BB%8B(Introducing-the-Query-Language)"><< 执行查询操作</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%89%A7%E8%A1%8C%E8%BF%87%E6%BB%A4%E5%99%A8(Excuting-Filters)">执行聚合 >></a>
+</div>
+
