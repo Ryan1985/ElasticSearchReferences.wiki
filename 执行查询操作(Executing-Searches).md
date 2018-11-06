@@ -96,6 +96,9 @@ GET /bank/_search
 }  
 
 
-
+<div align="right">
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3(The-Search-API)"><< 查询语句简介</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%89%A7%E8%A1%8C%E6%9F%A5%E8%AF%A2%E6%93%8D%E4%BD%9C(Executing-Searches)">执行过滤器 >></a>
+</div>
 
 
