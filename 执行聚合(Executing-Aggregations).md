@@ -159,3 +159,7 @@
 
 
 
+<div align="right">
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%89%A7%E8%A1%8C%E6%9F%A5%E8%AF%A2%E6%93%8D%E4%BD%9C(Executing-Searches)"><< 执行过滤器</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%89%A7%E8%A1%8C%E8%81%9A%E5%90%88(Executing-Aggregations)">小结 >></a>
+</div>
