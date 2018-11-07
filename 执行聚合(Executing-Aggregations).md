@@ -90,6 +90,8 @@
     }  
   }  
 }  
+
+
 注意我们如何将`average_balance`聚合嵌入到`group_by_state`聚合中的。这个是一个通用的格式。你可以在聚合请求中嵌套另一个聚合请求来抽象你的统计结果。  
 基于上面的聚合，我们来看一下如何根据`average_balance`来排序：  
 >GET /bank/_search  
