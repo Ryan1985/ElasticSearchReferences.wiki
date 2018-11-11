@@ -3,6 +3,6 @@ Elasticsearch是一个既简单又复杂的产品。到目前为止，我们了�
 
 
 <div align="right">
-<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%89%A7%E8%A1%8C%E8%BF%87%E6%BB%A4%E5%99%A8(Excuting-Filters)"><< 执行聚合</a>|
+<a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E6%89%A7%E8%A1%8C%E8%81%9A%E5%90%88(Executing-Aggregations)"><< 执行聚合</a>|
 <a href="https://github.com/Ryan1985/ElasticSearchReferences/wiki/%E5%85%A5%E9%97%A8%E5%B0%8F%E7%BB%93(Conclusion)">入门小结 >></a>
 </div>
